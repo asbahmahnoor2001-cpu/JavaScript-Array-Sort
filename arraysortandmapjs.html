@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>JavaScript Array Sort</title>
+
+</head>
+
+<body>
+
+<button onclick="ascending()">Ascending order</button>
+
+<button onclick="descending()">Descending order</button>
+
+<p id="result"></p>
+
+<p id="product_value"></p>
+
+
+<p id="results"></p>
+<button onclick="myFunctionN()">Try it</button>
+<script>
+
+var points = [40, 100, 1, 5, 25, 10];
+
+document.getElementById("result").innerHTML = points;
+
+function ascending() {
+
+points.sort(function(a, b) {
+
+return a - b;
+
+});
+
+document.getElementById("result").innerHTML = points;
+
+}
+
+function descending() {
+
+points.sort(function(a, b) {
+
+return b - a;
+
+});
+
+document.getElementById("result").innerHTML = points;
+
+}
+
+
+
+var numbers = [28,40,96,72];
+
+function myFunction(num) {
+    return num * 10;
+}
+
+var newarray = numbers.map(myFunction);
+
+document.getElementById("product_value").innerHTML = newarray;
+
+
+
+function myFunctionN() {
+    var x = 10;
+    var y = 20;
+
+    var a = eval("x + y") + "<br>";
+    var res = a; //concatenates the string
+
+    document.getElementById("results").innerHTML = res;
+}
+
+
+
+</script>
+
+</body>
+
+</html>
